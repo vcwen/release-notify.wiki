@@ -1,0 +1,2 @@
+Welcome to the release-notify wiki!
+![name](https://mmbiz.qpic.cn/mmbiz_jpg/p3TSd8VXxAnebxibO6ODFbYa1hQnDuRPpSEFRLFS4V3ucVl4fjGtyXtGfSLXJ8srMEpZoa1meibNwJfFpibhxGdcw/640?wx_fmt=jpeg&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
